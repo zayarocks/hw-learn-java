@@ -42,22 +42,12 @@ assessments.
 - [ ] Day 25 — Mathematical programming exercises
 - [ ] Day 26 — Characters
 - [ ] Day 27 — Strings and string concatenation
-- [ ] Day 28 — Module 3 mastery assessment
+- [ ] Day 28 — Intermediate programming mastery assessment
 
 ### Module 4 — Open Course Assessment
 
 - [ ] Day 29 — Comprehensive practice examination
-- [ ] Day 30 — Final course assessment
-
-## Daily Study Routine
-
-- Morning HackerRank challenges
-- Review previous material
-- Two-hour afternoon study session
-- Practical programming exercises
-- Daily skills assessment
-- 9 PM — Review
-- 10 PM — Evening HackerRank challenges
+- [ ] Day 30 — Final programming mastery assessment
 
 ## Java Jeff
 
