@@ -2,7 +2,7 @@
 
 Java Jeff is an experimental, locally hosted AI tutor designed
 to support my Java programming studies in preparation for
-my MSc in Computer Science at ██████████████████████.
+my MSc in Computer Science at █████-████ █████████.
 
 ## Specifications
 
