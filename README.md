@@ -50,7 +50,7 @@ A self-paced study plan with the goal of developing a strong foundation in Java 
 
 Java Jeff is a small, local agent designed to help me stick to my study plan. I had Jeff make his own interactive dashboard for us to communicate through, including text-to-speech and speech-to-text recognition. What do you think of the design he picked? 
 
-![JavaJeff's agent-created interactive dashboard](Screenshot%202026-12-16%20at%2023-00-02%20Java%20Jeff.png)
+![JavaJeff's agent-created interactive dashboard](dashboard_screenshot.png)
 
 **Warning**: This is entirely experimental, use at your own risk!
 
