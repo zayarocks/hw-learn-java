@@ -61,7 +61,7 @@ Java Jeff is a small, local agent designed to help me stick to my study plan. I 
 
 **Base model**: Qwen3 4B Instruct  
 **Parameters**: 4 billion  
-**Loaded model size**: 3.5 GB  
+**Model size**: 3.5 GB  (local)
 **Runtime**: Ollama  
 **Interface**: Custom python dashboard running locally  
 **Cloud**: None  
