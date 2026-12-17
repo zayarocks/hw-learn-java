@@ -1,8 +1,8 @@
-# JavaJeff
+# Java Jeff
 
-JavaJeff is an experimental, locally hosted AI tutor designed
+Java Jeff is an experimental, locally hosted AI tutor designed
 to support my Java programming studies in preparation for
-my MSc in Computer Science at Heriot-Watt University.
+my MSc in Computer Science at ██████████████████████.
 
 ## Specifications
 
