@@ -48,21 +48,6 @@ A self-paced study plan with the goal of developing a strong foundation in Java 
 
 ## Java Jeff
 
-> [!WARNING]
-> Use at your own risk.
-> Local models are extremely unpredictable.
-
 Java Jeff is a small, local agent designed to help me stick to my study plan. I had Jeff make his own interactive dashboard for us to communicate through, including text-to-speech and speech-to-text recognition.
 
 [Learn more about Jeff!](Jeff.md)
-
-
-### Specification
-
-**Base model**: Qwen3 4B Instruct  
-**Parameters**: 4 billion  
-**Model size**: 3.5 GB  (local)
-**Runtime**: Ollama  
-**Interface**: Custom python dashboard running locally  
-**Cloud**: None  
-
