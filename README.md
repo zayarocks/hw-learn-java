@@ -1,9 +1,6 @@
 # 30 Days of Java
 
-A self-paced study plan with the goal of developing
-a strong foundation in Java through coursework, 
-practical programming exercises, and independent 
-assessments.
+A self-paced study plan with the goal of developing a strong foundation in Java through coursework, practical programming exercises, and independent assessments in preparation of my graduate studies starting in January 2027.
 
 ## Study Plan
 
