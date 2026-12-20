@@ -1,53 +1,46 @@
-# 30 Days of Java
+# 30 Days of Java Mastery
 
-A self-paced study plan with the goal of developing a strong foundation in Java through coursework, practical programming exercises, and independent assessments in preparation of my graduate studies starting in January 2027.
+## Module 1 — Introduction
 
-## Study Plan
+- [x] Day 1 — Java Characteristics and Syntax
+- [x] Day 2 — Program Anatomy and Documentation
+- [x] Day 3 — Programming Errors and SDLC
 
-### Module 1 — Introduction to Learn Java Programming
+## Module 2 — Elementary Programming
 
-- [x] Day 1 — Why Java?
-- [x] Day 2 — Characteristics of Java
-- [x] Day 3 — Syntax and structure of a simple program
-- [x] Day 4 — Anatomy of a Java program
-- [x] Day 5 — Programming style and documentation
-- [ ] Day 6 — Programming errors
-- [ ] Day 7 — Software development life cycle
+- [x] Day 4 — Primitive Data Types
+- [x] Day 5 — Identifiers, Variables and Constants
+- [x] Day 6 — Numeric Literals and Overflow
+- [x] Day 7 — Conversion and Casting
+- [x] Day 8 — Arithmetic Operators
+- [x] Day 9 — Operator Precedence
+- [x] Day 10 — Assignment and Unary Operators
+- [x] Day 11 — Logical and Bitwise Operators
+- [x] Day 12 — Scanner and Output
+- [x] Day 13 — Foundations Review
 
-### Module 2 — Elementary Programming
+## Module 3 — Conditional Statements, Mathematical Functions, Characters and Strings
 
-- [ ] Day 8 — Primitive data types and ranges
-- [ ] Day 9 — Identifiers
-- [ ] Day 10 — Variables and constants
-- [ ] Day 11 — Common errors involving variables
-- [ ] Day 12 — Type conversion and casting
-- [ ] Day 13 — Arithmetic operators
-- [ ] Day 14 — Operator precedence
-- [ ] Day 15 — Assignment and unary operators
-- [ ] Day 16 — Operators practice and assessment
-- [ ] Day 17 — Scanner and user input
-- [ ] Day 18 — Elementary programming mastery assessment
+- [x] Day 14 — Conditional Statements
+- [ ] Day 15 — Mathematical Functions
+- [ ] Day 16 — Characters
+- [ ] Day 17 — Strings
+- [ ] Day 18 — Coding Laboratory
 
-### Module 3 — Conditional Statements, Mathematical Functions, Characters and Strings
+## Module 4 — Course Completion
 
-- [ ] Day 19 — Introduction to conditional statements
-- [ ] Day 20 — Types of conditional statements
-- [ ] Day 21 — Conditional programming exercises
-- [ ] Day 22 — Common errors in conditional statements
-- [ ] Day 23 — Conditional statements mastery assessment
-- [ ] Day 24 — Mathematical functions in Java
-- [ ] Day 25 — Mathematical programming exercises
-- [ ] Day 26 — Characters
-- [ ] Day 27 — Strings and string concatenation
-- [ ] Day 28 — Intermediate programming mastery assessment
+- [ ] Day 19 — Course Review
 
-### Module 4 — Open Course Assessment
+## Extended Java Study
 
-- [ ] Day 29 — Comprehensive practice examination
-- [ ] Day 30 — Final programming mastery assessment
-
-## Java Jeff
-
-Java Jeff is a small, local agent designed to help me stick to my study plan. I had Jeff make his own interactive dashboard for us to communicate through, including text-to-speech and speech-to-text recognition.
-
-[Learn more about Jeff!](Jeff.md)
+- [ ] Day 20 — While Loops
+- [ ] Day 21 — For Loops
+- [ ] Day 22 — Methods
+- [ ] Day 23 — Scope and Overloading
+- [ ] Day 24 — Arrays
+- [ ] Day 25 — Classes and Objects
+- [ ] Day 26 — Constructors and Encapsulation
+- [ ] Day 27 — Static and Instance Members
+- [ ] Day 28 — Inheritance and Polymorphism
+- [ ] Day 29 — Exceptions and Design
+- [ ] Day 30 — Final Review
