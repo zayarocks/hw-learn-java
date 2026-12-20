@@ -1,5 +1,7 @@
 # 30 Days of Java Mastery
 
+**Deadline**: January 17, 2027
+
 ## Module 1 — Introduction
 
 - [x] Day 1 — Java Characteristics and Syntax
