@@ -16,18 +16,6 @@ my MSc in Computer Science at █████-████ ███████
 | Interface | Python, HTML and CSS |
 | Processing | Fully local |
 
-## Features
-
-- Interactive Java tutoring
-- Customised 30-day study plan
-- Daily skills assessments
-- Programming exercises
-- Study progress tracking
-- Animated character interface
-- Text-to-speech support
-- Fully local AI processing
-- No external AI APIs required
-
 ## Objectives
 
 JavaJeff is designed to encourage disciplined study,
